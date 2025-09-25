@@ -9,7 +9,7 @@ def sent_detector():
     response = emotion_detector(text_to_analyze)
 
 
-    if response == None:
+    if response["dominant_emotion"] == None:
         return "Invalid Input! Try Again"
     else:
         dominant_emotion = response["dominant_emotion"]
@@ -21,6 +21,7 @@ def render_index_page():
 
 if __name__ == "__main__":
     app.run(host = "0.0.0.0", port = 5000)
+
 
 
 
